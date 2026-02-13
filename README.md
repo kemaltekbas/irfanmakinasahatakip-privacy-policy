@@ -1,0 +1,1 @@
+# irfanmakinasahatakip-privacy-policy
